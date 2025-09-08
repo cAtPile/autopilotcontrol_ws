@@ -1,0 +1,8 @@
+prefix=/home/a/autopilotcontrol_ws/devel
+
+Name: autopilotcontrol_pkg
+Description: Description of autopilotcontrol_pkg
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
